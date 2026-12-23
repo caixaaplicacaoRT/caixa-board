@@ -1,0 +1,17 @@
+Caixa Review Board — HTML, CSS e JavaScript
+
+index.html está na raiz. Mantenha todos os arquivos juntos.
+Pode abrir index.html diretamente para conferir; a conexão compartilhada exige internet.
+Para disponibilizar à equipe, publique o conteúdo em hospedagem estática HTTPS e compartilhe o endereço da página.
+Não é necessário Angular, Vite, Node ou compilação.
+
+Esta versão usa o mesmo Lovable Cloud da reunião atual; não cria um ambiente independente.
+Cards, participantes, anfitrião, resultados do brinde e brincadeira são compartilhados e atualizados automaticamente.
+A primeira pessoa que se identifica assume como anfitrião. Somente ela gerencia participantes, sorteia o brinde e revela as respostas.
+O próprio anfitrião pode usar Excluir anfitrião para liberar a função sem apagar participantes, cards ou resultados.
+Os sorteios são independentes e usam a mesma lista compartilhada. A brincadeira evita repetir autores até todos participarem.
+O PDF inclui o conteúdo dos cards, os ganhadores do brinde, os três participantes da brincadeira e a captura do quadro.
+As confirmações mostram apenas a pergunta, Cancelar e Confirmar, sem nome do site ou endereço do navegador.
+
+As imagens estão incorporadas para evitar falhas de captura do PDF ao abrir localmente.
+As fontes usam Google Fonts; sem internet o navegador usa fonte alternativa.
